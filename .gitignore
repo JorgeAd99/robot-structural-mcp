@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & temporary files
+logs/
+*.log
+*.tmp
+
+# Robot Structural Analysis project/model files
+*.rtd
+*.rtd.bak
+*.rt~
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

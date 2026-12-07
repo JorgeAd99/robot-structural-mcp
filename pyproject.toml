@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-structural-mcp"
+version = "0.1.0"
+description = "MCP server for Autodesk Robot Structural Analysis Professional via Windows COM (RobotOM)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "JorgeAd99" }
+]
+keywords = ["Robot Structural Analysis", "Autodesk", "MCP", "Structural Engineering", "CIRSOC", "COM", "FastMCP"]
+dependencies = [
+    "fastmcp==3.1.0",
+    "mcp==1.26.0",
+    "pywin32>=310",
+    "pydantic>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/JorgeAd99/robot-structural-mc"
+Repository = "https://github.com/JorgeAd99/robot-structural-mc.git"
+"Bug Tracker" = "https://github.com/JorgeAd99/robot-structural-mc/issues"
